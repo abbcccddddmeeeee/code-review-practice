@@ -1,1 +1,2 @@
-This is version 1 of the project.
+This is version 2 of the project.
+This project demonstrates the Code Review workflow.
